@@ -10,4 +10,8 @@ public class Hero{
     void display(){
         System.out.println("Hero's name\t: " + this.nama);
     }
+
+    void attack(Hero enemy){
+        System.out.println("Menyerang");
+    }
 }

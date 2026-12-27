@@ -40,5 +40,9 @@ public class Main {
         //Panggil hero5 di sini coba, pasti eror.. karena dia dianggap tipenya hero, bukan lagi hero agility
         // kumpulanHero[4].showOut();  || The method showOut() is undefined for the type Hero || 
 
+        //Aplikasinya
+        hero1.attack(hero3);
+        hero1.attack(hero2);
+        hero1.attack(hero5);
     }
 }
