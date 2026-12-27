@@ -6,4 +6,11 @@ public class HeroIntel extends Hero{
     HeroIntel(String nama){
         super(nama);
     }
+
+    @Override
+    void display(){
+        super.display();
+        System.out.println("Hero type\t: " + this.type +"\n");
+    }
+    
 }
