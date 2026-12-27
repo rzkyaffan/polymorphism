@@ -29,7 +29,7 @@ public class Main {
         kumpulanHero[1] = hero2;
         kumpulanHero[2] = hero3;
         kumpulanHero[3] = hero4;
-        kumpulanHero[4] = hero5;
+        kumpulanHero[4] = hero5; //Casting typenya dari hero agility ke Hero
 
 
 
